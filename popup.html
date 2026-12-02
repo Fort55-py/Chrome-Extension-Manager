@@ -1,1 +1,67 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chrome Extension Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="header">
+      <div>
+        <h1>Extension Manager</h1>
+        <p class="subtitle">Extension diagnostics</p>
+      </div>
+      <span class="version">v1.0</span>
+    </header>
+
+    <section class="extension-card">
+      <h2>Test Extension</h2>
+
+      <p class="extension-name" id="extensionName">
+        Waiting for inspection...
+      </p>
+
+      <div class="info-row">
+        <span>Extension ID</span>
+        <span id="extensionId" class="value">Not checked</span>
+      </div>
+
+      <div class="info-row">
+        <span>Status</span>
+        <span id="extensionStatus" class="value">Unknown</span>
+      </div>
+
+      <div class="info-row">
+        <span>Can disable?</span>
+        <span id="mayDisable" class="value">Unknown</span>
+      </div>
+
+      <div class="info-row">
+        <span>Can enable?</span>
+        <span id="mayEnable" class="value">Unknown</span>
+      </div>
+    </section>
+
+    <button id="inspectButton">
+      Inspect Extension
+    </button>
+
+    <p id="message" class="message">
+      Click the button to inspect your test extension.
+    </p>
+
+    <footer>
+      Chrome Extension Manager · Diagnostic Tool
+    </footer>
+
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
