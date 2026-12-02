@@ -1,1 +1,18 @@
 
+{
+  "manifest_version": 3,
+  "name": "Chrome Extension Manager",
+  "version": "1.0.0",
+  "description": "Inspect Chrome extensions and test permitted enable and disable operations.",
+  "permissions": [
+    "management"
+  ],
+  "action": {
+    "default_title": "Chrome Extension Manager",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
+
